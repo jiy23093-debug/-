@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全屏图片</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .bg-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .black-btn {
+            position: absolute;
+            left: 50%;
+            bottom: 25%; /* 中心偏下1/4位置 */
+            transform: translateX(-50%);
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .black-btn:hover {
+            background-color: #222;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 替换 src 为你的图片地址 -->
+        <img src="https://i0.hdslb.com/bfs/im_new/283b86c1b73faf073fe21e20a22296f6515958224.jpg" alt="背景图片" class="bg-image">
+        
+        <!-- 黑色按钮，点击跳转 -->
+        <a href="" class="black-btn">进入网站</a >
+    </div>
+</body>
+</html>
